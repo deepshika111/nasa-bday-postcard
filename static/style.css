@@ -176,7 +176,7 @@ form { max-width: 34rem; align-self: end; }
 .back { transform: rotateY(180deg); display: flex; }
 
 .front { padding: 2.2% 2.2% 0; display: flex; flex-direction: column; }
-.front img { flex: 1; min-height: 0; width: 100%; object-fit: cover; background: #05082a; cursor: pointer; }
+.front img { flex: 1; min-height: 0; width: 100%; object-fit: contain; background: #000; cursor: pointer; }
 .front img.whole { object-fit: contain; }
 .caption {
   display: flex;

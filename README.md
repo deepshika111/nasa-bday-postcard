@@ -6,6 +6,13 @@ Type in your birthday and this app turns NASA's picture from that day into a pos
 
 **Try it here:** https://nasa-bday-postcard.vercel.app
 
+
+![Airmail envelope with the birthday form](screenshots/screenshot1.png)
+
+![Postcard front with the NASA picture](screenshots/screenshot2.png)
+
+![Back of the postcard with a message and postmark](screenshots/screenshot3.png)
+
 ## What it does
 
 - Finds NASA's Astronomy Picture of the Day for your birthday

@@ -219,7 +219,6 @@ function fillCard(apod, birthYear) {
 
   const photo = $("photo");
   photo.alt = apod.title;
-  photo.classList.toggle("whole", photo.naturalWidth < photo.naturalHeight * 1.1);
 
   $("title").textContent = apod.title;
   $("date").textContent = longDate;
