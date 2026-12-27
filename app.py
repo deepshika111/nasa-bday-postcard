@@ -59,9 +59,13 @@ def get_apod(birthday: date):
 @app.get("/api/image")
 def get_image(apod_date: date):
     try:
-        return Response(load_image(apod_date), media_type="image/jpeg")
+        image = load_image(apod_date)
     except ApodError as error:
         raise HTTPException(502, str(error)) from None
+
+    # Keep the picture for a day in the browser and a year on the CDN.
+    headers = {"Cache-Control": "public, max-age=86400, s-maxage=31536000"}
+    return Response(image, media_type="image/jpeg", headers=headers)
 
 
 # Keep this last so it does not hide the API routes.
